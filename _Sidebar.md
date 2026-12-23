@@ -1,0 +1,11 @@
+* [Home](Home)
+* decisions
+  * [Bank data](decisions-20261222-bank-data)
+  * [Categories](decisions-20261222-categories)
+  * [Desktop app](decisions-20261222-desktop-app)
+  * [Household](decisions-20261222-household)
+  * [Plain SQL and native AOT](decisions-20261222-plain-sql-and-aot)
+  * [Repository and CI](decisions-20261222-repository-and-ci)
+  * [Screens](decisions-20261222-screens)
+  * [Wiki from the docs](decisions-20261223-wiki-from-docs)
+  * [Decision records](decisions-README)
