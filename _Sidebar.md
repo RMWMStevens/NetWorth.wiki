@@ -7,5 +7,6 @@
   * [Plain SQL and native AOT](decisions-20261222-plain-sql-and-aot)
   * [Repository and CI](decisions-20261222-repository-and-ci)
   * [Screens](decisions-20261222-screens)
+  * [App logo](decisions-20261223-app-logo)
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
   * [Decision records](decisions-README)
