@@ -9,4 +9,5 @@
   * [Screens](decisions-20261222-screens)
   * [App logo](decisions-20261223-app-logo)
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
+  * [Spending and savings](decisions-20261224-spending)
   * [Decision records](decisions-README)
