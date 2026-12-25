@@ -10,4 +10,5 @@
   * [App logo](decisions-20261223-app-logo)
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
   * [Spending and savings](decisions-20261224-spending)
+  * [Tests and builds](decisions-20261225-tests-and-builds)
   * [Decision records](decisions-README)
