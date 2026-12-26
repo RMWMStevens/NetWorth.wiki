@@ -1,4 +1,5 @@
 * [Home](Home)
+* [The screens](screens)
 * decisions
   * [Bank data](decisions-20261222-bank-data)
   * [Categories](decisions-20261222-categories)
@@ -11,4 +12,5 @@
   * [Wiki from the docs](decisions-20261223-wiki-from-docs)
   * [Spending and savings](decisions-20261224-spending)
   * [Tests and builds](decisions-20261225-tests-and-builds)
+  * [The README's text](decisions-20261226-readme-style)
   * [Decision records](decisions-README)
